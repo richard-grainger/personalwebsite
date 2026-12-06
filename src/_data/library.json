@@ -83,7 +83,8 @@
     "author": "David Collingridge",
     "year": 1980,
     "colour": "#3a4a6b",
-    "note": "The basis for several of my articles. Collingridge examines why societies struggle to steer emerging technologies before their harmful effects develop."
+    "note": "The basis for several of my articles. Collingridge examines why societies struggle to steer emerging technologies before their harmful effects develop.",
+    "cover": "/assets/covers/social-control-of-technology.jpg"
   },
   {
     "slug": "made-you-angry-earlier",
@@ -152,7 +153,7 @@
     "year": 2015,
     "colour": "#8a6d2f",
     "cover": "/assets/covers/superforecasting.jpg",
-    "note": ""
+    "note": "A natural next step from Kahneman: how we can calibrate our judgement and avoid the pitfalls of intuition to make better predictions about the future."
   },
   {
     "slug": "thinking-fast-and-slow",
@@ -190,6 +191,6 @@
     "year": 1991,
     "colour": "#4f6b3a",
     "cover": "/assets/covers/crossing-the-chasm.jpg",
-    "note": ""
+    "note": "Full of insights on why a new technology won't win just by being better. Getting it adopted into the mainstream takes a huge amount of energy, thought and care."
   }
 ]
