@@ -3,34 +3,81 @@ layout: base.njk
 title: Library
 permalink: /library/
 ---
-{#- Spine size: set "height" (percent of shelf, about 80 to 99) and/or
-    "width" (pixels, about 40 to 70) on a book in library.json to override
-    the automatic pattern. -#}
+{#- Each book in src/_data/library.json can have:
+      cover    a local image, e.g. "/assets/covers/my-book.jpg" (about 400px wide)
+      olCover  an Open Library cover ID, used when there's no local image
+      height   spine height, percent of shelf (about 80 to 99)
+      width    spine thickness in pixels (about 40 to 70)
+    With no cover at all, a plain card in the spine colour is shown. -#}
 <section class="library">
   <header class="library-intro">
     <h1>Library</h1>
     <p class="library-lede">{{ site.libraryLede }}</p>
   </header>
 
+  {% for row in library | batch(10) %}
+  {% set offset = loop.index0 * 10 %}
   <div class="shelf" aria-hidden="true">
-    {% for book in library %}
-    <a class="spine" href="#{{ book.slug }}" tabindex="-1"
-       style="--c: {{ book.colour }}; --h: {{ book.height or ([91, 98, 88, 95][loop.index0 % 4] if book.title.length > 20 else [86, 94, 80, 98, 90, 84][loop.index0 % 6]) }}%; --w: {{ book.width or ([46, 40, 52, 44, 48, 42][loop.index0 % 6] + (18 if book.title.length > 20 else 0)) }}px">
+    {% for book in row %}
+    {% set i = offset + loop.index0 %}
+    <a class="spine" href="#{{ book.slug }}" tabindex="-1" data-book="{{ book.slug }}"
+       style="--c: {{ book.colour }}; --h: {{ book.height or ([91, 98, 88, 95][i % 4] if book.title.length > 20 else [86, 94, 80, 98, 90, 84][i % 6]) }}%; --w: {{ book.width or ([46, 40, 52, 44, 48, 42][i % 6] + (18 if book.title.length > 20 else 0)) }}px">
       <span class="spine-title">{{ book.title }}</span>
       <span class="spine-author">{{ book.author | replace(" & ", " · ") }}</span>
     </a>
     {% endfor %}
     <span class="bookend"></span>
   </div>
+  {% endfor %}
 
-  <ul class="books">
+  <div class="books">
     {% for book in library %}
-    <li class="book" id="{{ book.slug }}" style="--c: {{ book.colour }}">
-      <h2 class="book-title">{{ book.title }}</h2>
-      {% if book.subtitle %}<p class="book-subtitle">{{ book.subtitle }}</p>{% endif %}
-      <p class="book-author">{{ book.author }} · {{ book.year }}</p>
-      <p class="book-note">{{ book.note }}</p>
-    </li>
+    {% set coverSrc = book.cover or (("https://covers.openlibrary.org/b/id/" + book.olCover + "-L.jpg") if book.olCover else "") %}
+    <details class="book" id="{{ book.slug }}" name="library" style="--c: {{ book.colour }}"{% if loop.first %} open{% endif %}>
+      <summary>
+        <span class="book-title">{{ book.title }}</span>
+        <span class="book-author">{{ book.author }} · {{ book.year }}</span>
+      </summary>
+      <div class="book-body">
+        <div class="book-cover">
+          {% if coverSrc %}
+          <img src="{{ coverSrc }}" alt="Cover of {{ book.title }}" loading="lazy" width="200" height="300"
+               onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'book-cover-card',textContent:{{ book.title | dump }}}))">
+          {% else %}
+          <span class="book-cover-card">{{ book.title }}</span>
+          {% endif %}
+        </div>
+        <div class="book-text">
+          {% if book.subtitle %}<p class="book-subtitle">{{ book.subtitle }}</p>{% endif %}
+          {% if book.note %}<p class="book-note">{{ book.note }}</p>{% endif %}
+        </div>
+      </div>
+    </details>
     {% endfor %}
-  </ul>
+  </div>
+
+  <p class="library-credit">Covers are photos of my own copies, or from <a href="https://openlibrary.org">Open Library</a>.</p>
 </section>
+
+<script>
+  // Clicking a spine opens that book's entry (and closes the others).
+  (function () {
+    const open = (slug) => {
+      const d = document.getElementById(slug);
+      if (!d) return;
+      document.querySelectorAll("details.book[open]").forEach((o) => { if (o !== d) o.open = false; });
+      d.open = true;
+      d.scrollIntoView({ behavior: "smooth", block: "center" });
+    };
+    document.querySelectorAll(".spine").forEach((s) =>
+      s.addEventListener("click", (e) => { e.preventDefault(); open(s.dataset.book); history.replaceState(null, "", "#" + s.dataset.book); })
+    );
+    // Older browsers without <details name>: keep only one open
+    document.querySelectorAll("details.book").forEach((d) =>
+      d.addEventListener("toggle", () => {
+        if (d.open) document.querySelectorAll("details.book[open]").forEach((o) => { if (o !== d) o.open = false; });
+      })
+    );
+    if (location.hash) open(location.hash.slice(1));
+  })();
+</script>
