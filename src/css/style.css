@@ -325,6 +325,8 @@ strong { font-weight: 600; color: var(--ink); }
 /* Photos that shouldn't blend: <img class="photo" …> */
 .article-body img.photo { mix-blend-mode: normal; border-radius: 4px; }
 
+.credit a { color: inherit; }
+.article-body .article-cover .credit { max-width: var(--measure); margin-left: auto; margin-right: auto; }
 .credit {
   display: block;
   margin-top: 4px;

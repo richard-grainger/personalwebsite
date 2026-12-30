@@ -22,6 +22,25 @@ hosted on Cloudflare Pages. Articles are plain Markdown files.
    `src/articles/` folder works entirely in the browser).
 4. Cloudflare Pages rebuilds and publishes automatically within a minute or two.
 
+## Cover images and credits
+
+Optional front matter gives an article a cover photo. It appears at the top of
+the article and goes into the RSS feed with its credit, which is where the HTMS
+Composites newsroom can read it from.
+
+```
+cover: "/assets/my-photo.jpg"
+coverAlt: "What the photo shows"
+coverCaption: "Caption under the photo"
+coverCredit: "Photographer"
+coverSource: "https://page-the-photo-came-from"
+coverLicence: "CC BY-SA 2.0"
+coverLicenceUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
+```
+
+Only `cover` is needed; leave out any that don't apply. If the photo is already
+in the article text, add `coverInBody: true` so it isn't shown twice.
+
 ## Scheduled publishing (queueing articles)
 
 The `date` in an article's front matter is its publication date, and you can

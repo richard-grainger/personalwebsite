@@ -20,6 +20,7 @@ layout: base.njk
   </nav>
 
   <div class="article-body">
+    {% if cover and not coverInBody %}{% include "cover-figure.njk" %}{% endif %}
     {{ content | safe }}
   </div>
 

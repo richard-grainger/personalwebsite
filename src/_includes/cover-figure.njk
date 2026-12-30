@@ -1,0 +1,6 @@
+{#- Cover photo at the top of an article, from its cover* front matter. -#}
+<figure class="article-cover">
+  <img class="photo" src="{{ cover }}" alt="{{ coverAlt }}">
+  {% if coverCaption %}<figcaption>{{ coverCaption }}</figcaption>{% endif %}
+  {% if coverCredit or coverLicence %}<small class="credit">Image: {% if coverCredit %}{% if coverSource %}<a href="{{ coverSource }}">{{ coverCredit }}</a>{% else %}{{ coverCredit }}{% endif %}{% endif %}{% if coverCredit and coverLicence %}, {% endif %}{% if coverLicence %}{% if coverLicenceUrl %}<a href="{{ coverLicenceUrl }}">{{ coverLicence }}</a>{% else %}{{ coverLicence }}{% endif %}{% endif %}</small>{% endif %}
+</figure>

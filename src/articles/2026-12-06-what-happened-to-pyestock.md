@@ -3,6 +3,13 @@ title: "What happened to Pyestock?"
 date: 2026-12-06
 summary: "Britain once flew Concorde's engines at Mach 2 in a Hampshire wood. What was this test site, why did we let it go, and how do we design without one?"
 category: Perspective
+cover: "/assets/pyestock-pipework.jpg"
+coverAlt: "Weathered red pipework and two round valves at the disused Pyestock site"
+coverCaption: "Pipework at Pyestock, photographed in 2010."
+coverCredit: "shando."
+coverSource: "https://commons.wikimedia.org/wiki/File:Double_Tapped_-_Pyestock_(4281015603).jpg"
+coverLicence: "CC BY-SA 2.0"
+coverLicenceUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
 ## In the woods in Hampshire

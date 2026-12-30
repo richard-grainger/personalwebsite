@@ -3,7 +3,7 @@ permalink: /feed.xml
 eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>{{ site.title }}</title>
     <link>{{ site.url }}</link>
@@ -17,6 +17,23 @@ eleventyExcludeFromCollections: true
       <guid>{{ site.url }}{{ article.url }}</guid>
       <pubDate>{{ article.date.toUTCString() }}</pubDate>
       <description>{{ article.data.summary }}</description>
+      {%- set d = article.data %}
+      {%- if d.cover %}
+      <media:content url="{{ site.url }}{{ d.cover }}" medium="image">
+        {%- if d.coverAlt %}
+        <media:description type="plain">{{ d.coverAlt }}</media:description>
+        {%- endif %}
+        {%- if d.coverCredit %}
+        <media:credit>{{ d.coverCredit }}</media:credit>
+        {%- endif %}
+        {%- if d.coverLicence %}
+        <media:license{% if d.coverLicenceUrl %} href="{{ d.coverLicenceUrl }}"{% endif %}>{{ d.coverLicence }}</media:license>
+        {%- endif %}
+        {%- if d.coverSource %}
+        <dc:source>{{ d.coverSource }}</dc:source>
+        {%- endif %}
+      </media:content>
+      {%- endif %}
     </item>
     {% endfor %}
   </channel>

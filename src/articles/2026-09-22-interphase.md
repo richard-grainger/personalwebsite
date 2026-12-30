@@ -4,6 +4,9 @@ title: "The Interphase is Everything"
 date: 2026-09-22
 summary: "The weakness that holds everything together; why the Fibre-Matrix interface is everything"
 category: Primer
+cover: "/assets/interphase.jpg"
+coverAlt: "Fibre pull-out in a composite surface"
+coverInBody: true
 ---
 
 
