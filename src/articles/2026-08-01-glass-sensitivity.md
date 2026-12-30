@@ -3,6 +3,13 @@ title: "Fibreglass chemical sensitivity"
 date: 2026-08-01
 summary: "How can glass beakers be used for the harshest chemical environments, but glass fibre cannot withstand acid or alkali?"
 category: Primer
+cover: "/assets/glass-fibre-roving.jpg"
+coverAlt: "Close-up of the cut end of a glass fibre roving, with loose filaments"
+coverCaption: "The cut end of a glass fibre roving."
+coverCredit: "NoiseD"
+coverSource: "https://commons.wikimedia.org/wiki/File:Glasfaser_Roving_(rotated).jpg"
+coverLicence: "CC BY-SA 3.0"
+coverLicenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 ---
 
 Fibreglass was, like many good things, an accident. In 1932 a young researcher at Owens-Illinois named Dale Kleist was trying to weld two glass blocks together when a jet of compressed air hit the molten stream and blew it into a cloud of fine fibres. What was meant to be a weld became wool. Within a few years Owens-Corning had turned the accident into an industry, and when the Second World War demanded radar domes that radio waves could pass through, glass fibres met polyester resin and the modern composite was born.
