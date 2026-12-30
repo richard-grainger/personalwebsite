@@ -3,6 +3,10 @@ title: "Inorganic Polymers"
 date: 2026-07-09
 summary: "Plastic made of stone? The strange story of inorganic polymers"
 category: Primer
+cover: "/assets/geopolymer.jpg"
+coverAlt: "HTMS geopolymer"
+coverCredit: "© HTMS Composites copyright 2026, used with permission"
+coverInBody: true
 ---
 
 A polymer, at heart, is just a paper chain. You take one small molecule, link it to another, link that to another, and keep going until you have something long and tangled enough to be useful. Everything we call plastic works this way, and nearly all of it is built from chains of carbon, which is why it burns, softens in the sun, and gives up entirely above a few hundred degrees.

@@ -3,6 +3,9 @@ title: "Qualification, characterisation and certification"
 date: 2026-11-02
 summary: "Three words people use interchangeably, and shouldn't."
 category: Primer
+cover: "/assets/coupons.jpg"
+coverAlt: "Batches of test coupons"
+coverInBody: true
 ---
 
 *Three words people use interchangeably, and shouldn't.*

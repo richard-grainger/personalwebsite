@@ -3,6 +3,13 @@ title: "Nobody Owns the Total"
 date: 2026-11-30
 summary: "A bridge I watched from my desk, and why a team of capable professionals can deliver an outcome any one of them could see was poor."
 category: "Perspective"
+cover: "/assets/gipsy-patch-lane.jpg"
+coverAlt: "Road narrowing through an old arched railway bridge on Gipsy Patch Lane"
+coverCaption: "The old railway bridge on Gipsy Patch Lane in 2010, before it was replaced."
+coverCredit: "Jaggery"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gipsy_Patch_Lane_railway_bridge,_Little_Stoke_-_geograph.org.uk_-_2156291.jpg"
+coverLicence: "CC BY-SA 2.0"
+coverLicenceUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
 ## The view from my desk

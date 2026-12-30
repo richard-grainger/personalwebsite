@@ -3,6 +3,12 @@ title: "Affordable Mass"
 date: 2026-10-10
 summary: "What happens to a materials engineer's approach when the component is designed to be lost?"
 category: Perspective
+cover: "/assets/weather-balloon.jpg"
+coverAlt: "Person in a red coat holding a large weather balloon on a snowy platform"
+coverCaption: "Launching a balloon in Antarctica."
+coverCredit: "NOAA Photo Library"
+coverSource: "https://commons.wikimedia.org/wiki/File:Wea01128_-_Flickr_-_NOAA_Photo_Library.jpg"
+coverLicence: "Public domain"
 ---
 
 *What happens to a materials engineer's approach when the component is designed to be lost.*

@@ -3,6 +3,9 @@ title: "The Hypersonics Bottleneck Is Manufacturing, Not Design"
 date: 2026-08-05
 summary: "A hypersonic vehicle is not an aircraft that happens to get hot. It is a thermal protection system with an engine."
 category: Perspective
+cover: "/assets/blackbird.jpg"
+coverAlt: "Lockheed SR-71 Blackbird"
+coverInBody: true
 ---
 
 Start with a simple piece of physics: when an aircraft pushes through air, the air piles up ahead of it and gets hot, and the heating grows roughly with the square of the speed. That square is a staircase, and each step up changes what the vehicle must be made of. At Mach 2, Concorde's nose reached about 127°C. Hot enough to stretch the airframe by a couple of hundred millimetres, cool enough for aluminium. At Mach 3, the SR-71 ran hundreds of degrees hotter and had to be built from titanium, with corrugated panels designed to expand and joints that famously wept fuel on the runway until the aircraft warmed up and sealed itself. And somewhere past Mach 4 or 5, the staircase leaves metal behind altogether. The air itself becomes a blowtorch; leading edges see well over 1000°C . A hypersonic vehicle is not an aircraft that happens to get hot. It is a thermal protection system with an engine.

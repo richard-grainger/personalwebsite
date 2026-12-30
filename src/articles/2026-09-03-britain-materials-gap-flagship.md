@@ -3,6 +3,10 @@ title: "Britain's High-Temperature Materials Gap"
 date: 2026-09-03
 summary: "The UK has a genuine chance to lead European supply chains in CMCs within five to ten years, so why don't we?"
 category: Perspective
+cover: "/assets/carbon.jpg"
+coverAlt: "The first carbon fibre"
+coverCredit: "Science Museum Group Collection"
+coverInBody: true
 ---
 
 # Britain's High-Temperature Materials Gap
